@@ -1,9 +1,9 @@
-
 import { useState } from "react";
 import "./App.css";
 import UploadMaterial from "./UploadMaterial";
 import QuizZone from "./QuizZone";
 import BookLibrary from "./BookLibrary";
+import MockInterview from "./MockInterview";
 
 type Tab =
   | "Home"
