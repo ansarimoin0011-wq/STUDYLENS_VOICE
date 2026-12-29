@@ -303,23 +303,13 @@ function App() {
           </section>
         )}
 
-        {/* MOCK INTERVIEW */}
-        {activeTab === "Mock Interview" && (
-          <section className="workspace page-enter">
-            <div className="workspace-heading">
-              <span className="section-label">CAREER PREPARATION</span>
-              <h1>Mock Interview</h1>
-              <p>
-                Practice your interview skills. Full interview
-                functionality is coming next.
-              </p>
-            </div>
-
-            <div className="coming-card">
-              🎙️ Your interview practice workspace is being prepared.
-            </div>
-          </section>
-        )}
+      {/* MOCK INTERVIEW */}
+{activeTab === "Mock Interview" && (
+  <MockInterview
+    materialText={materialText}
+    onTextExtracted={setMaterialText}
+  />
+)}
 
         {/* AI TUTOR */}
         {activeTab === "AI Tutor" && (
