@@ -303,13 +303,14 @@ function App() {
           </section>
         )}
 
-      {/* MOCK INTERVIEW */}
+     {/* MOCK INTERVIEW */}
 {activeTab === "Mock Interview" && (
   <MockInterview
     materialText={materialText}
     onTextExtracted={setMaterialText}
   />
 )}
+      
 
         {/* AI TUTOR */}
         {activeTab === "AI Tutor" && (
